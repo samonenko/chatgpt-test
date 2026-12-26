@@ -19,6 +19,11 @@ export default defineConfig({
           { text: 'Лекция', link: '/ead-algorithms/01-lecture' },
           { text: 'Семинар', link: '/ead-algorithms/01-seminar' },
           { text: 'Домашняя работа', link: '/ead-algorithms/01-homework' }
+        ] },
+        { text: '2. Асимптотический анализ', items: [
+          { text: 'Лекция', link: '/ead-algorithms/02-lecture' },
+          { text: 'Семинар', link: '/ead-algorithms/02-seminar' },
+          { text: 'Домашняя работа', link: '/ead-algorithms/02-homework' }
         ] }
       ],
       '/': [{ text: 'Материалы', items: [
